@@ -1,0 +1,3468 @@
+{
+ "episode": "me02",
+ "title": "The ENTIRE 2008 Financial Crisis in 15 Minutes",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "speed": 1.27,
+ "gap": 0.32,
+ "tail": 10.0,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "hp",
+      "col": "#1f6a48",
+      "w": 6
+     }
+    ],
+    "xr": [
+     1999.5,
+     2017.6
+    ],
+    "yr": [
+     90,
+     200
+    ],
+    "yt": [
+     100,
+     125,
+     150,
+     175,
+     200
+    ],
+    "xt": [
+     2000,
+     2003,
+     2006,
+     2009,
+     2012,
+     2015
+    ],
+    "unit": "US house prices, January 2000 = 100",
+    "head": "S&P Cotality Case-Shiller US National index · FRED",
+    "bands": [
+     {
+      "x0": 2007.92,
+      "x1": 2009.5,
+      "label": "recession",
+      "col": "rgba(29,43,36,0.08)",
+      "at": 0.05
+     }
+    ],
+    "dots": [
+     {
+      "x": 2006.542,
+      "label": "July 2006 peak",
+      "at": 0.25,
+      "dx": 18,
+      "dy": -22,
+      "col": "#1f6a48"
+     },
+     {
+      "x": 2012.125,
+      "label": "Feb 2012",
+      "at": 0.45,
+      "dx": 0,
+      "dy": 50,
+      "align": "center"
+     }
+    ],
+    "tags": [
+     {
+      "text": "−27%",
+      "ax": 330,
+      "ay": 290,
+      "at": 0.42,
+      "fill": "#b8392c",
+      "px": 64
+     },
+     {
+      "text": "8.7 million jobs lost",
+      "ax": 330,
+      "ay": 395,
+      "at": 0.62,
+      "px": 34
+     }
+    ],
+    "draw": [
+     0.02,
+     0.55
+    ]
+   },
+   "text": "You have heard of Lehman Brothers. But why did a 27% fall in house prices cost 8.7 million American jobs?",
+   "visual": "US house prices 2000 to 2017 drawing; the peak and trough marked; tags -27% and 8.7 million jobs lost",
+   "say": "You have heard of Leeman Brothers. But why did a twenty-seven percent fall in house prices cost eight point seven million American jobs?"
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "title": [
+     "The entire 2008",
+     "financial crisis"
+    ],
+    "sub": "cheap money, subprime, Lehman, the panic, the rescue, the cost",
+    "kicker": "Money, Entirely",
+    "chart": {
+     "series": [
+      {
+       "k": "hp",
+       "col": "#1f6a48",
+       "w": 6
+      }
+     ],
+     "xr": [
+      1999.5,
+      2017.6
+     ],
+     "yr": [
+      90,
+      200
+     ],
+     "yt": [
+      100,
+      125,
+      150,
+      175,
+      200
+     ],
+     "xt": [
+      2000,
+      2003,
+      2006,
+      2009,
+      2012,
+      2015
+     ],
+     "unit": "US house prices, January 2000 = 100",
+     "head": "S&P Cotality Case-Shiller US National index · FRED",
+     "bands": [
+      {
+       "x0": 2007.92,
+       "x1": 2009.5,
+       "label": "recession",
+       "col": "rgba(29,43,36,0.08)",
+       "at": 0.05
+      }
+     ],
+     "dots": [
+      {
+       "x": 2006.542,
+       "label": "July 2006 peak",
+       "at": 0.25,
+       "dx": 18,
+       "dy": -22,
+       "col": "#1f6a48"
+      },
+      {
+       "x": 2012.125,
+       "label": "Feb 2012",
+       "at": 0.45,
+       "dx": 0,
+       "dy": 50,
+       "align": "center"
+      }
+     ],
+     "tags": [
+      {
+       "text": "−27%",
+       "ax": 330,
+       "ay": 290,
+       "at": 0.42,
+       "fill": "#b8392c",
+       "px": 64
+      },
+      {
+       "text": "8.7 million jobs lost",
+       "ax": 330,
+       "ay": 395,
+       "at": 0.62,
+       "px": 34
+      }
+     ]
+    },
+    "hold": 4.6
+   },
+   "text": "This is the entire 2008 financial crisis, step by step, in 15 minutes. The line on screen is the Case-Shiller index of US house prices. From 2000 it climbs for six and a half years. Then it falls for more than five.",
+   "visual": "title card over the house-price line",
+   "say": "This is the entire two thousand and eight financial crisis, step by step, in fifteen minutes. The line on screen is the Case Shiller index of U.S. House prices. From two thousand it climbs for six and a half years. Then it falls for more than five."
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Falling house prices hurt",
+     "homeowners and builders.",
+     "In 2008 they took the financial",
+     "system to the brink."
+    ],
+    "accent": [
+     2,
+     3
+    ],
+    "lh": 100
+   },
+   "text": "A fall in house prices should hurt homeowners and builders. On its own, it should not bring the American financial system to the brink of collapse. In 2008 it did, because of what had been built on top of those houses.",
+   "visual": "statement",
+   "say": "A fall in house prices should hurt homeowners and builders. On its own, it should not bring the American financial system to the brink of collapse. In two thousand and eight it did, because of what had been built on top of those houses."
+  },
+  {
+   "id": "b04",
+   "chapter": "",
+   "scene": "chain",
+   "p": {
+    "head": "The whole chain, link by link",
+    "links": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "blank": true
+   },
+   "text": "By the end, you will have the whole chain, link by link, from cheap money to the rules that changed afterwards. Every chart is our own calculation from public data.",
+   "visual": "ten blank chain links"
+  },
+  {
+   "id": "b05",
+   "chapter": "In this video",
+   "scene": "chain",
+   "p": {
+    "head": "In this video",
+    "links": [
+     [
+      "Cheap money",
+      "and the boom"
+     ],
+     "Subprime loans",
+     [
+      "Packaged",
+      "and rated"
+     ],
+     "Leverage",
+     "The turn",
+     [
+      "Bear, Lehman",
+      "and AIG"
+     ],
+     "The panic",
+     [
+      "TARP and",
+      "the Fed"
+     ],
+     [
+      "The cost: jobs",
+      "and homes"
+     ],
+     "What changed"
+    ],
+    "at": [
+     0.1,
+     0.22,
+     0.32,
+     0.43,
+     0.48,
+     0.56,
+     0.68,
+     0.75,
+     0.82,
+     0.9
+    ]
+   },
+   "text": "We go in order: cheap money and the housing boom, subprime loans, how those loans were packaged and rated, borrowing, the turn, Bear Stearns, Lehman and AIG, the panic, the rescue, the cost, and what changed.",
+   "visual": "chain links fill with the chapter names",
+   "say": "We go in order: cheap money and the housing boom, subprime loans, how those loans were packaged and rated, borrowing, the turn, Bear Sturns, Leeman and A.I.G., the panic, the rescue, the cost, and what changed."
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · Cheap money and the boom",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "fedfunds",
+      "col": "#285c8c",
+      "w": 3.5
+     },
+     {
+      "k": "target",
+      "col": "#b8392c",
+      "w": 4.5
+     }
+    ],
+    "legend": [
+     {
+      "col": "#b8392c",
+      "txt": "Fed's target rate"
+     },
+     {
+      "col": "#285c8c",
+      "txt": "effective rate, monthly average"
+     }
+    ],
+    "xr": [
+     1995,
+     2008.5
+    ],
+    "yr": [
+     0,
+     7
+    ],
+    "yt": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "yf": "pct",
+    "xt": [
+     1995,
+     1997,
+     1999,
+     2001,
+     2003,
+     2005,
+     2007
+    ],
+    "unit": "percent",
+    "draw": [
+     0.02,
+     0.5
+    ],
+    "bands": [
+     {
+      "x0": 2001.17,
+      "x1": 2001.88,
+      "label": "2001 recession",
+      "at": 0.1,
+      "ly": 600,
+      "col": "rgba(29,43,36,0.08)"
+     },
+     {
+      "x0": 2003.48,
+      "x1": 2004.49,
+      "label": "1% for a year",
+      "at": 0.45,
+      "ly": 300
+     }
+    ],
+    "dots": [
+     {
+      "x": 2003.96,
+      "k": "fedfunds",
+      "label": "lowest since 1958",
+      "at": 0.8,
+      "dx": 0,
+      "dy": 52,
+      "align": "center",
+      "col": "#285c8c"
+     }
+    ],
+    "head": "Cheap money · FRED (DFEDTAR, FEDFUNDS)"
+   },
+   "text": "Start with the price of money. After the 2001 recession, the Federal Reserve cut its target interest rate again and again. By June 2003 it was 1%, and it stayed there for a year. The rate banks actually paid each other was the lowest since 1958.",
+   "visual": "Fed target and effective rate 1995 to 2008; 1% band",
+   "say": "Start with the price of money. After the two thousand and one recession, the Federal Reserve cut its target interest rate again and again. By June two thousand and three it was one percent, and it stayed there for a year. The rate banks actually paid each other was the lowest since nineteen fifty-eight."
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · Cheap money and the boom",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "mort30",
+      "col": "#1f6a48",
+      "w": 5
+     }
+    ],
+    "xr": [
+     1995,
+     2008.5
+    ],
+    "yr": [
+     4,
+     10
+    ],
+    "yt": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "yf": "pct",
+    "xt": [
+     1995,
+     1997,
+     1999,
+     2001,
+     2003,
+     2005,
+     2007
+    ],
+    "unit": "30-year fixed mortgage rate, monthly average of weekly survey",
+    "draw": [
+     0.02,
+     0.5
+    ],
+    "dots": [
+     {
+      "x": 2003.45,
+      "y": 5.21,
+      "label": [
+       "June 2003: 5.21%",
+       "weekly low"
+      ],
+      "at": 0.45,
+      "dx": 0,
+      "dy": 52,
+      "align": "center"
+     }
+    ],
+    "head": "Cheap mortgages · Freddie Mac survey via FRED (MORTGAGE30US)"
+   },
+   "text": "Cheap short-term money fed into cheap mortgages. In June 2003, the average 30-year fixed mortgage rate fell to 5.21%. Lower monthly payments meant buyers could bid more for the same house.",
+   "visual": "30-year mortgage rate, 2003 low",
+   "say": "Cheap short-term money fed into cheap mortgages. In June two thousand and three, the average thirty-year fixed mortgage rate fell to five point two one percent. Lower monthly payments meant buyers could bid more for the same house."
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · Cheap money and the boom",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "hp",
+      "col": "#1f6a48",
+      "w": 6,
+      "label": "house prices +85%",
+      "labelAt": 0.55,
+      "ldx": -10,
+      "ldy": -26,
+      "lalign": "right"
+     },
+     {
+      "k": "cpi2000",
+      "col": "#285c8c",
+      "w": 5,
+      "label": "consumer prices +20%",
+      "labelAt": 0.6,
+      "ldx": -10,
+      "ldy": 60,
+      "lalign": "right"
+     }
+    ],
+    "xr": [
+     2000,
+     2006.6
+    ],
+    "yr": [
+     90,
+     200
+    ],
+    "yt": [
+     100,
+     125,
+     150,
+     175,
+     200
+    ],
+    "xt": [
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006
+    ],
+    "unit": "January 2000 = 100",
+    "draw": [
+     0.02,
+     0.5
+    ],
+    "tags": [
+     {
+      "text": "about 4 times as fast",
+      "ax": 330,
+      "ay": 300,
+      "at": 0.8,
+      "fill": "#b8392c"
+     }
+    ],
+    "head": "January 2000 to the July 2006 peak · Case-Shiller and CPI-U via FRED"
+   },
+   "text": "And they did. From January 2000 to the peak in July 2006, US house prices rose 85%. Over the same years, consumer prices in general rose 20%. Houses were getting dearer about four times as fast as everything else.",
+   "visual": "house prices vs consumer prices, Jan 2000 = 100",
+   "say": "And they did. From January two thousand to the peak in July two thousand and six, U.S. House prices rose eighty-five percent. Over the same years, consumer prices in general rose twenty percent. Houses were getting dearer about four times as fast as everything else."
+  },
+  {
+   "id": "b09",
+   "chapter": "1 · Cheap money and the boom",
+   "scene": "lines",
+   "p": {
+    "charts": [
+     {
+      "series": [
+       {
+        "k": "starts",
+        "col": "#9a6e12",
+        "w": 4
+       }
+      ],
+      "xr": [
+       1995,
+       2012
+      ],
+      "yr": [
+       0,
+       2.5
+      ],
+      "yt": [
+       0,
+       1,
+       2
+      ],
+      "xt": [
+       1995,
+       2000,
+       2005,
+       2010
+      ],
+      "unit": "housing starts, millions a year (annual rate)",
+      "draw": [
+       0.02,
+       0.35
+      ],
+      "box": [
+       110,
+       115,
+       1700,
+       440
+      ],
+      "dots": [
+       {
+        "x": 2006.04,
+        "label": "Jan 2006: 2.27 million",
+        "at": 0.3,
+        "dx": 18,
+        "dy": -6,
+        "col": "#9a6e12"
+       }
+      ],
+      "head": "Building · Census via FRED (HOUST)"
+     },
+     {
+      "series": [
+       {
+        "k": "mdebt",
+        "col": "#b8392c",
+        "w": 5
+       }
+      ],
+      "xr": [
+       1995,
+       2012
+      ],
+      "yr": [
+       0,
+       12
+      ],
+      "yt": [
+       0,
+       4,
+       8,
+       12
+      ],
+      "xt": [
+       1995,
+       2000,
+       2005,
+       2010
+      ],
+      "unit": "home mortgage debt, $ trillion",
+      "draw": [
+       0.3,
+       0.75
+      ],
+      "box": [
+       110,
+       610,
+       1700,
+       440
+      ],
+      "dots": [
+       {
+        "x": 2000.875,
+        "label": "end 2000: $4.8tn",
+        "at": 0.6,
+        "dx": 0,
+        "dy": -26,
+        "align": "center"
+       },
+       {
+        "x": 2007.875,
+        "label": "end 2007: $10.6tn",
+        "at": 0.8,
+        "dx": -18,
+        "dy": -22,
+        "align": "right"
+       }
+      ],
+      "head": "Borrowing · Federal Reserve Z.1 via FRED (HHMSDODNS)"
+     }
+    ]
+   },
+   "text": "Builders raced to keep up, and households borrowed to buy. Home mortgage debt more than doubled, from $4.8 trillion at the end of 2000 to $10.6 trillion at the end of 2007.",
+   "visual": "housing starts; mortgage debt doubling",
+   "say": "Builders raced to keep up, and households borrowed to buy. Home mortgage debt more than doubled, from four point eight trillion dollars at the end of two thousand to ten point six trillion dollars at the end of two thousand and seven."
+  },
+  {
+   "id": "b10",
+   "chapter": "1 · Cheap money and the boom",
+   "scene": "lines",
+   "p": {
+    "charts": [
+     {
+      "series": [
+       {
+        "k": "target",
+        "col": "#b8392c",
+        "w": 5
+       }
+      ],
+      "xr": [
+       2002,
+       2008.5
+      ],
+      "yr": [
+       0,
+       6
+      ],
+      "yt": [
+       0,
+       2,
+       4,
+       6
+      ],
+      "yf": "pct",
+      "xt": [
+       2002,
+       2003,
+       2004,
+       2005,
+       2006,
+       2007,
+       2008
+      ],
+      "unit": "Fed's target rate",
+      "draw": [
+       0.02,
+       0.45
+      ],
+      "box": [
+       110,
+       115,
+       1700,
+       440
+      ],
+      "tags": [
+       {
+        "text": "17 hikes in a row",
+        "ax": 330,
+        "ay": 300,
+        "at": 0.4,
+        "fill": "#b8392c",
+        "px": 36
+       }
+      ],
+      "vl": [
+       {
+        "x": 2006.49,
+        "label": [
+         "June 2006",
+         "5.25%"
+        ],
+        "at": 0.6,
+        "align": "right",
+        "ly": 90
+       }
+      ],
+      "head": "The Fed raises rates · FRED (DFEDTAR)"
+     },
+     {
+      "series": [
+       {
+        "k": "hp",
+        "col": "#1f6a48",
+        "w": 5
+       }
+      ],
+      "xr": [
+       2002,
+       2008.5
+      ],
+      "yr": [
+       100,
+       200
+      ],
+      "yt": [
+       100,
+       150,
+       200
+      ],
+      "xt": [
+       2002,
+       2003,
+       2004,
+       2005,
+       2006,
+       2007,
+       2008
+      ],
+      "unit": "house prices, Jan 2000 = 100",
+      "draw": [
+       0.3,
+       0.8
+      ],
+      "box": [
+       110,
+       610,
+       1700,
+       440
+      ],
+      "vl": [
+       {
+        "x": 2006.542,
+        "label": [
+         "July 2006",
+         "peak"
+        ],
+        "at": 0.75,
+        "ly": 150
+       }
+      ],
+      "head": "House prices · Case-Shiller via FRED"
+     }
+    ]
+   },
+   "text": "The Fed did raise rates again, 17 times in a row, from 1% in mid-2004 to 5.25% in June 2006. That was the month before house prices peaked.",
+   "visual": "the target rate rising 17 times; house prices peaking a month after the last hike",
+   "say": "The Fed did raise rates again, seventeen times in a row, from one percent in mid-two thousand and four to five point two five percent in June two thousand and six. That was the month before house prices peaked."
+  },
+  {
+   "id": "b11",
+   "chapter": "1 · Cheap money and the boom",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Nationwide falls in house prices",
+     "had been rare."
+    ],
+    "accent": [
+     1
+    ],
+    "sub": "So a great deal was built as if they could not happen."
+   },
+   "text": "Nationwide falls in US house prices had been rare. So a great deal was built as if they could not happen.",
+   "visual": "statement",
+   "say": "Nationwide falls in U.S. House prices had been rare. So a great deal was built as if they could not happen."
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · Subprime mortgages",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Subprime mortgage:",
+     "a loan to a borrower",
+     "with a weak credit record"
+    ],
+    "accent": [
+     0
+    ],
+    "sub": "Historically, often turned down unless the government insured the loan"
+   },
+   "text": "Second link: who was borrowing. A subprime mortgage is a loan to someone with a weak credit record. Historically, lenders often turned such borrowers down unless the government insured the loan.",
+   "visual": "definition"
+  },
+  {
+   "id": "b13",
+   "chapter": "2 · Subprime mortgages",
+   "scene": "vbars",
+   "p": {
+    "head": "Mortgages to borrowers with credit scores under 620, share of all mortgage dollars · our sums of NY Fed data",
+    "max": 16,
+    "yt": [
+     0,
+     4,
+     8,
+     12,
+     16
+    ],
+    "yf": "pct",
+    "lpx": 30,
+    "vpx": 34,
+    "step": 0.05,
+    "bars": [
+     {
+      "label": "2003",
+      "value": 7.7,
+      "txt": "7.7%",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2004",
+      "value": 12.5,
+      "txt": "12.5%",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2005",
+      "value": 12.0,
+      "txt": "12.0%",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2006",
+      "value": 13.6,
+      "txt": "13.6%",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2007",
+      "value": 12.7,
+      "txt": "12.7%",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2008",
+      "value": 9.1,
+      "txt": "9.1%",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2009",
+      "value": 5.7,
+      "txt": "5.7%",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2010",
+      "value": 4.8,
+      "txt": "4.8%",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2011",
+      "value": 3.4,
+      "txt": "3.4%",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2012",
+      "value": 2.9,
+      "txt": "2.9%",
+      "col": "#1f6a48"
+     }
+    ],
+    "foot": "New York Fed Consumer Credit Panel/Equifax, origination dollars by credit score · 2006: $376 billion under 620"
+   },
+   "text": "We measured the change with the New York Fed's credit-record data. Take mortgages to borrowers with credit scores under 620, the lowest band in that data. In 2003 they were 7.7% of all mortgage dollars. By 2006 they were 13.6%: $376 billion in one year.",
+   "visual": "bars: under-620 share by year, 2003 to 2012",
+   "say": "We measured the change with the New York Fed's credit-record data. Take mortgages to borrowers with credit scores under six hundred and twenty, the lowest band in that data. In two thousand and three they were seven point seven percent of all mortgage dollars. By two thousand and six they were thirteen point six percent: three hundred and seventy-six billion dollars in one year."
+  },
+  {
+   "id": "b14",
+   "chapter": "2 · Subprime mortgages",
+   "scene": "card",
+   "p": {
+    "label": "Riskier loans · Federal Reserve History; FCIC Report",
+    "big": [
+     "Riskier loans"
+    ],
+    "lines": [
+     "Some borrowers did not have to show they could repay",
+     "Many loans: interest-only or adjustable",
+     "2005–06: nearly 1 borrower in 10 took a loan",
+     "whose balance could grow every month (option ARM)"
+    ],
+    "hot": 2,
+    "step": 1.6,
+    "ly": 290
+   },
+   "text": "Loans also got riskier. Some borrowers did not have to show they could repay. Many loans were interest-only or adjustable, so payments could jump later. In 2005 and 2006, nearly one borrower in ten took a loan whose balance could grow every month.",
+   "visual": "loan features card",
+   "say": "Loans also got riskier. Some borrowers did not have to show they could repay. Many loans were interest only or adjustable, so payments could jump later. In two thousand and five and two thousand and six, nearly one borrower in ten took a loan whose balance could grow every month."
+  },
+  {
+   "id": "b15",
+   "chapter": "2 · Subprime mortgages",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "The lender did not",
+     "keep the loan.",
+     "It sold it on."
+    ],
+    "accent": [
+     2
+    ]
+   },
+   "text": "Why would a lender make a loan that might not be repaid? Because, more and more, the lender did not keep the loan. It sold it on.",
+   "visual": "statement"
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · Packaged and rated",
+   "scene": "pipeline",
+   "p": {
+    "nodes": [
+     {
+      "x": 90,
+      "y": 400,
+      "w": 260,
+      "label": "Borrowers",
+      "sub": "thousands of mortgages",
+      "glyph": "houses",
+      "at": 0.04
+     },
+     {
+      "x": 460,
+      "y": 400,
+      "w": 260,
+      "label": "Lender",
+      "sub": "makes the loans",
+      "glyph": "bank",
+      "at": 0.17
+     },
+     {
+      "x": 830,
+      "y": 400,
+      "w": 260,
+      "label": "Pool",
+      "sub": "loans bundled",
+      "glyph": "pool",
+      "at": 0.3
+     },
+     {
+      "x": 1200,
+      "y": 400,
+      "w": 260,
+      "label": "Bonds",
+      "sub": "cut into slices",
+      "glyph": "slices",
+      "at": 0.43
+     },
+     {
+      "x": 1570,
+      "y": 400,
+      "w": 260,
+      "label": "Investors",
+      "sub": "around the world",
+      "glyph": "globe",
+      "at": 0.56
+     }
+    ],
+    "arrows": [
+     [
+      0,
+      1,
+      "loans",
+      0.1
+     ],
+     [
+      1,
+      2,
+      "sold on",
+      0.23
+     ],
+     [
+      2,
+      3,
+      "",
+      0.36
+     ],
+     [
+      3,
+      4,
+      "sold",
+      0.49
+     ]
+    ],
+    "foot": [
+     "Monthly payments flow along the chain to the bondholders",
+     "securitization"
+    ],
+    "head": "Securitization"
+   },
+   "text": "Third link: the machine that bought those loans. It is called securitization. A bank buys thousands of mortgages, puts them in a pool, and sells bonds that are paid from the borrowers' monthly payments.",
+   "visual": "borrowers to lender to pool to sliced bonds to investors"
+  },
+  {
+   "id": "b17",
+   "chapter": "3 · Packaged and rated",
+   "scene": "tranches",
+   "p": {
+    "head": "One pool, three slices · a worked example, round numbers",
+    "stacks": [
+     {
+      "title": "A pool of mortgages",
+      "x": 640,
+      "slices": [
+       {
+        "name": "Top: triple-A",
+        "a": 20,
+        "b": 100,
+        "col": "#2f7a55"
+       },
+       {
+        "name": "Middle: triple-B",
+        "a": 5,
+        "b": 20,
+        "col": "#b8742e"
+       },
+       {
+        "name": "Bottom: first loss",
+        "a": 0,
+        "b": 5,
+        "col": "#a83a2c"
+       }
+      ],
+      "lossLabels": true
+     }
+    ],
+    "foot": "Losses fill from the bottom. The top slice is paid first and loses last."
+   },
+   "text": "The bonds are cut into slices, stacked like floors in a building. When borrowers default, the losses hit the bottom slice first. The top slice is paid first and loses last, so it was rated triple-A, the safest grade there is.",
+   "visual": "a pool cut into three slices",
+   "say": "The bonds are cut into slices, stacked like floors in a building. When borrowers default, the losses hit the bottom slice first. The top slice is paid first and loses last, so it was rated triple A, the safest grade there is."
+  },
+  {
+   "id": "b18",
+   "chapter": "3 · Packaged and rated",
+   "scene": "tranches",
+   "p": {
+    "head": "Losses hit the bottom slice first · a worked example",
+    "stacks": [
+     {
+      "title": "A pool of mortgages",
+      "x": 640,
+      "slices": [
+       {
+        "name": "Top: triple-A",
+        "a": 20,
+        "b": 100,
+        "col": "#2f7a55"
+       },
+       {
+        "name": "Middle: triple-B",
+        "a": 5,
+        "b": 20,
+        "col": "#b8742e"
+       },
+       {
+        "name": "Bottom: first loss",
+        "a": 0,
+        "b": 5,
+        "col": "#a83a2c"
+       }
+      ],
+      "loss": [
+       [
+        0.42,
+        4
+       ],
+       [
+        0.78,
+        15
+       ]
+      ],
+      "lossName": "pool losses",
+      "lossLabels": true
+     }
+    ],
+    "foot": "Illustration, not data: our own round numbers"
+   },
+   "text": "Here is a worked example of our own, in round numbers. The bottom 5% of the pool takes the first losses, the middle 15% takes the next, and the top 80% is triple-A. If 4% of the pool is lost, only the bottom slice is hit. Even at 15%, the triple-A slice loses nothing.",
+   "visual": "losses rising to 4% then 15%",
+   "say": "Here is a worked example of our own, in round numbers. The bottom five percent of the pool takes the first losses, the middle fifteen percent takes the next, and the top eighty percent is triple A. If four percent of the pool is lost, only the bottom slice is hit. Even at fifteen percent, the triple A slice loses nothing."
+  },
+  {
+   "id": "b19",
+   "chapter": "3 · Packaged and rated",
+   "scene": "pipeline",
+   "p": {
+    "head": "A CDO: middle slices from many pools, sliced again",
+    "nh": 200,
+    "nodes": [
+     {
+      "x": 170,
+      "y": 230,
+      "w": 420,
+      "label": "Pool A: middle slice",
+      "sub": "triple-B",
+      "glyph": "slices",
+      "gs": 0.7,
+      "at": 0.05
+     },
+     {
+      "x": 170,
+      "y": 480,
+      "w": 420,
+      "label": "Pool B: middle slice",
+      "sub": "triple-B",
+      "glyph": "slices",
+      "gs": 0.7,
+      "at": 0.15
+     },
+     {
+      "x": 170,
+      "y": 730,
+      "w": 420,
+      "label": "Pool C: middle slice",
+      "sub": "triple-B",
+      "glyph": "slices",
+      "gs": 0.7,
+      "at": 0.25
+     },
+     {
+      "x": 1150,
+      "y": 480,
+      "w": 560,
+      "label": "A CDO, sliced again",
+      "sub": "its top slice: triple-A",
+      "glyph": "slices",
+      "at": 0.55,
+      "hot": true,
+      "col": "#b8392c"
+     }
+    ],
+    "arrows": [
+     [
+      0,
+      3,
+      "",
+      0.35
+     ],
+     [
+      1,
+      3,
+      "",
+      0.4
+     ],
+     [
+      2,
+      3,
+      "",
+      0.45
+     ]
+    ]
+   },
+   "text": "Then the industry went a step further. It gathered the middle slices, rated around triple-B, from many pools into a new security, a collateralized debt obligation, or CDO, and sliced that again. Its top slice was rated triple-A too.",
+   "visual": "middle slices from many pools gathered into a CDO",
+   "say": "Then the industry went a step further. It gathered the middle slices, rated around triple B, from many pools into a new security, a collateralized debt obligation, or C.D.O., and sliced that again. Its top slice was rated triple A too."
+  },
+  {
+   "id": "b20",
+   "chapter": "3 · Packaged and rated",
+   "scene": "tranches",
+   "p": {
+    "head": "Every pool loses 15% · a worked example",
+    "stacks": [
+     {
+      "title": "Each pool",
+      "x": 300,
+      "slices": [
+       {
+        "name": "Top: triple-A",
+        "a": 20,
+        "b": 100,
+        "col": "#2f7a55"
+       },
+       {
+        "name": "Middle: triple-B",
+        "a": 5,
+        "b": 20,
+        "col": "#b8742e"
+       },
+       {
+        "name": "Bottom: first loss",
+        "a": 0,
+        "b": 5,
+        "col": "#a83a2c"
+       }
+      ],
+      "loss": [
+       [
+        0.25,
+        15
+       ]
+      ],
+      "lossName": "losses",
+      "lossLabels": true,
+      "sub": "the pool's own triple-A: untouched"
+     },
+     {
+      "title": "The CDO, made of middle slices",
+      "x": 1100,
+      "slices": [
+       {
+        "name": "CDO top: triple-A",
+        "a": 25,
+        "b": 100,
+        "col": "#2f7a55"
+       },
+       {
+        "name": "CDO middle",
+        "a": 10,
+        "b": 25,
+        "col": "#b8742e"
+       },
+       {
+        "name": "CDO bottom",
+        "a": 0,
+        "b": 10,
+        "col": "#a83a2c"
+       }
+      ],
+      "loss": [
+       [
+        0.6,
+        66.7
+       ]
+      ],
+      "lossName": "underlying losses",
+      "lossLabels": true,
+      "at": 0.45,
+      "sub": "each middle slice lost 67%"
+     }
+    ],
+    "foot": "Illustration, not data: our own round numbers"
+   },
+   "text": "But every one of those middle slices rested on the same thing: American house prices. In our example, if every pool loses 15%, each pool's own triple-A slice is untouched. The CDO's triple-A slice loses 56%.",
+   "visual": "pool vs CDO at 15% losses; CDO triple-A loses 56%",
+   "say": "But every one of those middle slices rested on the same thing: American house prices. In our example, if every pool loses fifteen percent, each pool's own triple A slice is untouched. The C.D.O.'s triple A slice loses fifty-six percent."
+  },
+  {
+   "id": "b21",
+   "chapter": "3 · Packaged and rated",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "A triple-A label",
+     "on top of risky slices"
+    ],
+    "accent": [
+     0
+    ],
+    "sub": "only as safe as the bet that they would not all go bad at once"
+   },
+   "text": "That is the trick in one picture. A triple-A label stacked on risky slices was only as safe as the bet that they would not all go bad at once.",
+   "visual": "statement",
+   "say": "That is the trick in one picture. A triple A label stacked on risky slices was only as safe as the bet that they would not all go bad at once."
+  },
+  {
+   "id": "b22",
+   "chapter": "3 · Packaged and rated",
+   "scene": "counter",
+   "p": {
+    "head": "Moody's, 2000 to 2007 · FCIC Report",
+    "tiles": [
+     {
+      "big": "≈45,000",
+      "small": "mortgage-related securities",
+      "label": "rated triple-A"
+     },
+     {
+      "big": "6",
+      "small": "US companies rated triple-A",
+      "label": "early 2010",
+      "col": "#b8392c"
+     }
+    ],
+    "foot": "The rating agencies were paid by the firms whose securities they rated",
+    "footPx": 40
+   },
+   "text": "The rating agencies were paid by the firms whose securities they rated. The official inquiry found that from 2000 to 2007, Moody's rated nearly 45,000 mortgage-related securities triple-A. In early 2010, only six American companies had that rating.",
+   "visual": "45,000 vs six",
+   "say": "The rating agencies were paid by the firms whose securities they rated. The official inquiry found that from two thousand to two thousand and seven, Moody's rated nearly forty-five thousand mortgage-related securities triple A. In early twenty ten, only six American companies had that rating."
+  },
+  {
+   "id": "b23",
+   "chapter": "3 · Packaged and rated",
+   "scene": "counter",
+   "p": {
+    "head": "Moody's in 2006 · FCIC Report",
+    "tiles": [
+     {
+      "big": "30 a day",
+      "small": "mortgage securities rated triple-A",
+      "label": "every working day"
+     },
+     {
+      "big": "83%",
+      "small": "of that year's triple-A",
+      "label": "later downgraded",
+      "col": "#b8392c"
+     }
+    ]
+   },
+   "text": "In 2006 alone, Moody's gave its triple-A to 30 mortgage-related securities every working day. Of the mortgage securities it rated triple-A that year, 83% were later downgraded.",
+   "visual": "30 a day; 83% downgraded",
+   "say": "In two thousand and six alone, Moody's gave its triple A to thirty mortgage-related securities every working day. Of the mortgage securities it rated triple A that year, eighty-three percent were later downgraded."
+  },
+  {
+   "id": "b24",
+   "chapter": "4 · Leverage",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Leverage:",
+     "borrowed money multiplies",
+     "gains, and losses"
+    ],
+    "accent": [
+     0
+    ]
+   },
+   "text": "Fourth link: borrowing. Leverage means using borrowed money to own more than your own money could buy. It multiplies gains, and it multiplies losses.",
+   "visual": "definition"
+  },
+  {
+   "id": "b25",
+   "chapter": "4 · Leverage",
+   "scene": "balance",
+   "p": {
+    "head": "Bear Stearns, end of 2007 · FCIC Report; our arithmetic",
+    "assets": 395.4,
+    "debt": 383.6,
+    "equity": 11.8,
+    "aTxt": "$395.4bn",
+    "dTxt": "$383.6bn",
+    "eTxt": "$11.8bn of its own",
+    "aLabel": "what it owned",
+    "dLabel": "what it owed",
+    "big": "33 : 1",
+    "bigSub": "assets for each $1 of its own",
+    "bigAt": 0.7,
+    "bigY": 640
+   },
+   "text": "Here is our arithmetic on the inquiry's figures. At the end of 2007, the investment bank Bear Stearns had $11.8 billion of its own money and $383.6 billion of debts. That is about $33 of assets for every $1 of its own.",
+   "visual": "balance sheet: assets vs debts and a thin slice of equity",
+   "say": "Here is our arithmetic on the inquiry's figures. At the end of two thousand and seven, the investment bank Bear Sturns had eleven point eight billion dollars of its own money and three hundred and eighty-three point six billion dollars of debts. That is about thirty-three dollars of assets for every one dollar of its own."
+  },
+  {
+   "id": "b26",
+   "chapter": "4 · Leverage",
+   "scene": "balance",
+   "p": {
+    "head": "Bear Stearns, end of 2007 · FCIC Report; our arithmetic",
+    "assets": 395.4,
+    "debt": 383.6,
+    "equity": 11.8,
+    "aTxt": "$395.4bn",
+    "dTxt": "$383.6bn",
+    "eTxt": "$11.8bn of its own",
+    "aLabel": "what it owned",
+    "dLabel": "what it owed",
+    "drop": 3,
+    "dropAt": 0.12,
+    "dropTxt": "a 3% fall erases it",
+    "big": "40 : 1",
+    "bigSub": "five investment banks, at most (FCIC)",
+    "bigAt": 0.6,
+    "bigY": 640
+   },
+   "text": "At that ratio, a fall of just 3% in the value of what Bear owned would wipe out all of its own money. The inquiry found the five big investment banks ran leverage as high as 40 to 1, where a drop of less than 3% could do it.",
+   "visual": "assets fall 3%; the equity disappears",
+   "say": "At that ratio, a fall of just three percent in the value of what Bear owned would wipe out all of its own money. The inquiry found the five big investment banks ran leverage as high as forty to one, where a drop of less than three percent could do it."
+  },
+  {
+   "id": "b27",
+   "chapter": "4 · Leverage",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Up to $70 billion",
+     "borrowed overnight"
+    ],
+    "accent": [
+     0
+    ],
+    "sub": "Bear Stearns, end of 2007: borrowed again every day (FCIC)"
+   },
+   "text": "And much of the borrowing was overnight. Bear was borrowing as much as $70 billion a night, money that had to be borrowed again every single day.",
+   "visual": "statement",
+   "say": "And much of the borrowing was overnight. Bear was borrowing as much as seventy billion dollars a night, money that had to be borrowed again every single day."
+  },
+  {
+   "id": "b28",
+   "chapter": "4 · Leverage",
+   "scene": "hbars",
+   "p": {
+    "head": "Leverage: assets for each $1 of own capital · FCIC Report; Bear: our arithmetic",
+    "max": 80,
+    "x0": 760,
+    "lh": 140,
+    "rows": [
+     {
+      "label": "Bear Stearns",
+      "sub": "end of 2007",
+      "value": 33.5,
+      "txt": "33 to 1"
+     },
+     {
+      "label": "Five investment banks",
+      "sub": "as high as",
+      "value": 40,
+      "txt": "40 to 1"
+     },
+     {
+      "label": "Fannie Mae + Freddie Mac",
+      "sub": "counting loans guaranteed",
+      "value": 75,
+      "txt": "75 to 1",
+      "col": "#b8392c"
+     }
+    ],
+    "foot": "Lehman, end of 2007: $111 billion of real estate holdings and securities, over 4 times its equity"
+   },
+   "text": "Lehman Brothers held $111 billion of real estate and related securities, more than four times its own capital. Fannie Mae and Freddie Mac, the two giant government-sponsored mortgage firms, were leveraged 75 to 1, counting the loans they guaranteed.",
+   "visual": "leverage ratios",
+   "say": "Leeman Brothers held one hundred and eleven billion dollars of real estate and related securities, more than four times its own capital. Fanny May and Freddie Mac, the two giant government-sponsored mortgage firms, were leveraged seventy-five to one, counting the loans they guaranteed."
+  },
+  {
+   "id": "b29",
+   "chapter": "5 · The turn",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "hp",
+      "col": "#1f6a48",
+      "w": 6
+     }
+    ],
+    "xr": [
+     2000,
+     2013
+    ],
+    "yr": [
+     90,
+     200
+    ],
+    "yt": [
+     100,
+     125,
+     150,
+     175,
+     200
+    ],
+    "xt": [
+     2000,
+     2002,
+     2004,
+     2006,
+     2008,
+     2010,
+     2012
+    ],
+    "unit": "US house prices, January 2000 = 100",
+    "head": "S&P Cotality Case-Shiller US National index · FRED",
+    "draw": [
+     0.02,
+     0.8
+    ],
+    "bands": [
+     {
+      "x0": 2007.92,
+      "x1": 2009.5,
+      "label": "recession",
+      "col": "rgba(29,43,36,0.08)",
+      "at": 0.05
+     }
+    ],
+    "vl": [
+     {
+      "x": 2006.542,
+      "label": [
+       "July 2006",
+       "the peak"
+      ],
+      "at": 0.4,
+      "align": "right",
+      "ly": 0
+     }
+    ]
+   },
+   "text": "Then the line turned. House prices peaked in July 2006. Borrowers who had counted on refinancing, or selling at a profit, could do neither.",
+   "visual": "house prices turning in 2006",
+   "say": "Then the line turned. House prices peaked in July two thousand and six. Borrowers who had counted on refinancing, or selling at a profit, could do neither."
+  },
+  {
+   "id": "b30",
+   "chapter": "5 · The turn",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "delinq",
+      "col": "#b8392c",
+      "w": 5
+     }
+    ],
+    "xr": [
+     1991,
+     2026.5
+    ],
+    "yr": [
+     0,
+     12
+    ],
+    "yt": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ],
+    "yf": "pct",
+    "xt": [
+     1995,
+     2000,
+     2005,
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "unit": "single-family mortgages delinquent, all commercial banks",
+    "draw": [
+     0.02,
+     0.6
+    ],
+    "bands": [
+     {
+      "x0": 2007.92,
+      "x1": 2009.5,
+      "label": "",
+      "col": "rgba(29,43,36,0.08)",
+      "at": 0.05
+     }
+    ],
+    "dots": [
+     {
+      "x": 2004.875,
+      "label": "late 2004: 1.41%",
+      "at": 0.3,
+      "dx": 0,
+      "dy": 50,
+      "align": "center"
+     },
+     {
+      "x": 2010.125,
+      "label": "early 2010: 11.48%",
+      "at": 0.55,
+      "dx": 18,
+      "dy": -16
+     }
+    ],
+    "head": "Late payments · FRED (DRSFRMACBS)"
+   },
+   "text": "At commercial banks, the share of single-family mortgages behind on payments rose from 1.41% in late 2004 to 11.48% in early 2010. That is eight times as many.",
+   "visual": "bank mortgage delinquency rate",
+   "say": "At commercial banks, the share of single-family mortgages behind on payments rose from one point four one percent in late two thousand and four to eleven point four eight percent in early twenty ten. That is eight times as many."
+  },
+  {
+   "id": "b31",
+   "chapter": "5 · The turn",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "April 2007:",
+     "New Century Financial",
+     "goes bankrupt"
+    ],
+    "accent": [
+     0
+    ],
+    "sub": [
+     "Subprime-backed securities downgraded in large numbers;",
+     "the bond market funding those loans shuts (Federal Reserve History)"
+    ]
+   },
+   "text": "In April 2007, New Century Financial, a leading subprime lender, went bankrupt. Securities backed by subprime loans were downgraded in large numbers, and the bond market that funded those loans shut.",
+   "visual": "statement",
+   "say": "In April two thousand and seven, New Century Financial, a leading subprime lender, went bankrupt. Securities backed by subprime loans were downgraded in large numbers, and the bond market that funded those loans shut."
+  },
+  {
+   "id": "b32",
+   "chapter": "5 · The turn",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "ted",
+      "col": "#b8392c",
+      "w": 3
+     }
+    ],
+    "xr": [
+     2006,
+     2008
+    ],
+    "yr": [
+     0,
+     3
+    ],
+    "yt": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "xt": [
+     2006,
+     2006.5,
+     2007,
+     2007.5,
+     2008
+    ],
+    "unit": "TED spread, percentage points (daily)",
+    "draw": [
+     0.02,
+     0.7
+    ],
+    "hl": [
+     {
+      "y": 0.47,
+      "col": "#8d927f",
+      "at": 0.3
+     }
+    ],
+    "tags": [
+     {
+      "text": "2006 average: 0.47",
+      "ax": 330,
+      "ay": 330,
+      "at": 0.45,
+      "fill": "#8d927f",
+      "px": 34
+     }
+    ],
+    "dots": [
+     {
+      "x": 2007.636,
+      "y": 2.42,
+      "label": "Aug 2007: 2.42",
+      "at": 0.82,
+      "dx": -18,
+      "dy": -10,
+      "align": "right"
+     }
+    ],
+    "head": "Banks wary of lending to each other · FRED (TEDRATE: 3-month LIBOR minus T-bill)"
+   },
+   "text": "By August 2007, banks were wary of lending to each other. One gauge is the TED spread: the extra interest banks charged each other for three-month loans, over what the US government paid. It averaged under half a point in 2006. In August 2007 it hit 2.42.",
+   "visual": "TED spread 2006 to 2007",
+   "say": "By August two thousand and seven, banks were wary of lending to each other. One gauge is the Ted spread: the extra interest banks charged each other for three-month loans, over what the U.S. Government paid. It averaged under half a point in two thousand and six. In August two thousand and seven it hit two point four two."
+  },
+  {
+   "id": "b33",
+   "chapter": "5 · The turn",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Losses inside firms",
+     "leveraged 30 or 40 to 1"
+    ],
+    "accent": [
+     1
+    ],
+    "sub": "and it was hard to tell which ones"
+   },
+   "text": "The Fed began cutting rates in September 2007. But the losses sat inside firms that had borrowed 30 or 40 times their capital, and it was hard to tell which ones.",
+   "visual": "statement",
+   "say": "The Fed began cutting rates in September two thousand and seven. But the losses sat inside firms that had borrowed thirty or forty times their capital, and it was hard to tell which ones."
+  },
+  {
+   "id": "b34",
+   "chapter": "6 · Bear Stearns, Lehman and AIG",
+   "scene": "timeline",
+   "p": {
+    "head": "Bear Stearns · about $400 billion in assets",
+    "y0": 360,
+    "lh": 200,
+    "events": [
+     {
+      "date": "Mar 13, 2008",
+      "text": [
+       "Bear tells the Fed it will not have",
+       "enough cash for the next day"
+      ]
+     },
+     {
+      "date": "Mar 16",
+      "text": [
+       "Bear agrees to merge with JPMorgan Chase",
+       "New York Fed lends about $29 billion against hard-to-sell assets"
+      ]
+     }
+    ],
+    "at": [
+     0.3,
+     2
+    ],
+    "foot": "Federal Reserve History, 'Support for Specific Institutions'"
+   },
+   "text": "Bear Stearns went first. It had about $400 billion in assets. On March 13, 2008, it told the Federal Reserve it would not have enough cash to meet its obligations the next day.",
+   "visual": "timeline: March 13",
+   "say": "Bear Sturns went first. It had about four hundred billion dollars in assets. On March thirteenth, two thousand and eight, it told the Federal Reserve it would not have enough cash to meet its obligations the next day."
+  },
+  {
+   "id": "b35",
+   "chapter": "6 · Bear Stearns, Lehman and AIG",
+   "scene": "timeline",
+   "p": {
+    "head": "Bear Stearns · about $400 billion in assets",
+    "y0": 360,
+    "lh": 200,
+    "shown": 1,
+    "events": [
+     {
+      "date": "Mar 13, 2008",
+      "text": [
+       "Bear tells the Fed it will not have",
+       "enough cash for the next day"
+      ]
+     },
+     {
+      "date": "Mar 16",
+      "text": [
+       "Bear agrees to merge with JPMorgan Chase",
+       "New York Fed lends about $29 billion against hard-to-sell assets"
+      ]
+     }
+    ],
+    "at": [
+     0.1
+    ],
+    "foot": "Federal Reserve History, 'Support for Specific Institutions'"
+   },
+   "text": "That weekend, Bear agreed to merge with JPMorgan Chase. The New York Fed lent about $29 billion against Bear's hardest-to-sell assets. Bear avoided bankruptcy, and the question became: who is next?",
+   "visual": "timeline: March 16",
+   "say": "That weekend, Bear agreed to merge with J.P. Morgan Chase. The New York Fed lent about twenty-nine billion dollars against Bear's hardest to sell assets. Bear avoided bankruptcy, and the question became: who is next?"
+  },
+  {
+   "id": "b36",
+   "chapter": "6 · Bear Stearns, Lehman and AIG",
+   "scene": "timeline",
+   "p": {
+    "head": "One week in September 2008 · FCIC Report, Federal Reserve",
+    "events": [
+     {
+      "date": "Sun, Sep 7",
+      "text": [
+       "Government takes over Fannie Mae and Freddie Mac",
+       "FHFA conservatorship"
+      ]
+     },
+     {
+      "date": "Sep 13–14",
+      "text": [
+       "Lehman weekend at the New York Fed: no private rescue",
+       "Bank of America agrees to buy Merrill Lynch"
+      ]
+     },
+     {
+      "date": "Mon, Sep 15",
+      "text": [
+       "Lehman Brothers files for bankruptcy",
+       "the largest in American history"
+      ],
+      "hot": true
+     },
+     {
+      "date": "Tue, Sep 16",
+      "text": [
+       "AIG: the Fed lends up to $85 billion",
+       "for a 79.9% government stake"
+      ]
+     }
+    ],
+    "at": [
+     0.6,
+     2,
+     2,
+     2
+    ],
+    "lh": 150
+   },
+   "text": "Six months later, the answer came all at once. Here is one week from the official record. On Sunday, September 7, the government took over Fannie Mae and Freddie Mac.",
+   "visual": "September timeline: Sep 7",
+   "say": "Six months later, the answer came all at once. Here is one week from the official record. On Sunday, September seventh, the government took over Fanny May and Freddie Mac."
+  },
+  {
+   "id": "b37",
+   "chapter": "6 · Bear Stearns, Lehman and AIG",
+   "scene": "timeline",
+   "p": {
+    "head": "One week in September 2008 · FCIC Report, Federal Reserve",
+    "events": [
+     {
+      "date": "Sun, Sep 7",
+      "text": [
+       "Government takes over Fannie Mae and Freddie Mac",
+       "FHFA conservatorship"
+      ]
+     },
+     {
+      "date": "Sep 13–14",
+      "text": [
+       "Lehman weekend at the New York Fed: no private rescue",
+       "Bank of America agrees to buy Merrill Lynch"
+      ]
+     },
+     {
+      "date": "Mon, Sep 15",
+      "text": [
+       "Lehman Brothers files for bankruptcy",
+       "the largest in American history"
+      ],
+      "hot": true
+     },
+     {
+      "date": "Tue, Sep 16",
+      "text": [
+       "AIG: the Fed lends up to $85 billion",
+       "for a 79.9% government stake"
+      ]
+     }
+    ],
+    "shown": 1,
+    "at": [
+     0.1,
+     2,
+     2
+    ],
+    "lh": 150
+   },
+   "text": "The next weekend, officials gathered the heads of the big banks at the New York Fed to find a private rescue for Lehman. It failed. By Sunday night, Bank of America had agreed to buy Merrill Lynch.",
+   "visual": "September timeline: Lehman weekend",
+   "say": "The next weekend, officials gathered the heads of the big banks at the New York Fed to find a private rescue for Leeman. It failed. By Sunday night, Bank of America had agreed to buy Merrill Lynch."
+  },
+  {
+   "id": "b38",
+   "chapter": "6 · Bear Stearns, Lehman and AIG",
+   "scene": "timeline",
+   "p": {
+    "head": "One week in September 2008 · FCIC Report, Federal Reserve",
+    "events": [
+     {
+      "date": "Sun, Sep 7",
+      "text": [
+       "Government takes over Fannie Mae and Freddie Mac",
+       "FHFA conservatorship"
+      ]
+     },
+     {
+      "date": "Sep 13–14",
+      "text": [
+       "Lehman weekend at the New York Fed: no private rescue",
+       "Bank of America agrees to buy Merrill Lynch"
+      ]
+     },
+     {
+      "date": "Mon, Sep 15",
+      "text": [
+       "Lehman Brothers files for bankruptcy",
+       "the largest in American history"
+      ],
+      "hot": true
+     },
+     {
+      "date": "Tue, Sep 16",
+      "text": [
+       "AIG: the Fed lends up to $85 billion",
+       "for a 79.9% government stake"
+      ]
+     }
+    ],
+    "shown": 2,
+    "at": [
+     0.05,
+     2
+    ],
+    "lh": 150
+   },
+   "text": "Monday, September 15: Lehman Brothers filed for bankruptcy, the largest in American history. There was no rescue. The Fed's chairman said Lehman lacked enough good collateral for a loan the Fed could expect to be repaid.",
+   "visual": "September timeline: Lehman files",
+   "say": "Monday, September fifteenth: Leeman Brothers filed for bankruptcy, the largest in American history. There was no rescue. The Fed's chairman said Leeman lacked enough good collateral for a loan the Fed could expect to be repaid."
+  },
+  {
+   "id": "b39",
+   "chapter": "6 · Bear Stearns, Lehman and AIG",
+   "scene": "timeline",
+   "p": {
+    "head": "One week in September 2008 · FCIC Report, Federal Reserve",
+    "events": [
+     {
+      "date": "Sun, Sep 7",
+      "text": [
+       "Government takes over Fannie Mae and Freddie Mac",
+       "FHFA conservatorship"
+      ]
+     },
+     {
+      "date": "Sep 13–14",
+      "text": [
+       "Lehman weekend at the New York Fed: no private rescue",
+       "Bank of America agrees to buy Merrill Lynch"
+      ]
+     },
+     {
+      "date": "Mon, Sep 15",
+      "text": [
+       "Lehman Brothers files for bankruptcy",
+       "the largest in American history"
+      ],
+      "hot": true
+     },
+     {
+      "date": "Tue, Sep 16",
+      "text": [
+       "AIG: the Fed lends up to $85 billion",
+       "for a 79.9% government stake"
+      ]
+     }
+    ],
+    "shown": 3,
+    "at": [
+     0.05
+    ],
+    "lh": 150
+   },
+   "text": "Tuesday, September 16: AIG, an insurer with about $1 trillion in assets, could not post the collateral its contracts demanded. It had sold protection, called credit default swaps, against mortgage-related securities going bad. The Fed lent it up to $85 billion, for a 79.9% government stake.",
+   "visual": "September timeline: AIG",
+   "say": "Tuesday, September sixteenth: A.I.G., an insurer with about one trillion dollars in assets, could not post the collateral its contracts demanded. It had sold protection, called credit default swaps, against mortgage-related securities going bad. The Fed lent it up to eighty-five billion dollars, for a seventy-nine point nine percent government stake."
+  },
+  {
+   "id": "b40",
+   "chapter": "6 · Bear Stearns, Lehman and AIG",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Bear: saved. Lehman: not.",
+     "AIG: saved."
+    ],
+    "accent": [
+     1
+    ],
+    "sub": [
+     "US commitment to AIG: over $180 billion (FCIC)",
+     "The inquiry: inconsistent handling added to the uncertainty"
+    ]
+   },
+   "text": "The government's commitment to AIG eventually passed $180 billion. Bear had been saved, Lehman had not, AIG had. The inquiry found this inconsistent handling added to the uncertainty.",
+   "visual": "statement",
+   "say": "The government's commitment to A.I.G. Eventually passed one hundred and eighty billion dollars. Bear had been saved, Leeman had not, A.I.G. Had. The inquiry found this inconsistent handling added to the uncertainty."
+  },
+  {
+   "id": "b41",
+   "chapter": "7 · The panic",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Tuesday, September 16:",
+     "a money market fund",
+     "'breaks the buck'"
+    ],
+    "accent": [
+     2
+    ],
+    "sub": "Reserve Primary Fund: less than $1 back for each $1, after losses on Lehman debt"
+   },
+   "text": "That same Tuesday, a money market fund, the Reserve Primary Fund, said it could no longer pay back $1 for every $1 invested, because of losses on Lehman debt. Money market funds were meant to be as safe as cash.",
+   "visual": "statement",
+   "say": "That same Tuesday, a money market fund, the Reserve Primary Fund, said it could no longer pay back one dollar for every one dollar invested, because of losses on Leeman debt. Money market funds were meant to be as safe as cash."
+  },
+  {
+   "id": "b42",
+   "chapter": "7 · The panic",
+   "scene": "pipeline",
+   "p": {
+    "head": "The run on money market funds · Federal Reserve History",
+    "nodes": [
+     {
+      "x": 100,
+      "y": 380,
+      "w": 380,
+      "label": "Investors",
+      "sub": "pull money out",
+      "glyph": "globe",
+      "at": 0.02
+     },
+     {
+      "x": 620,
+      "y": 380,
+      "w": 380,
+      "label": "Money market funds",
+      "sub": "must sell",
+      "glyph": "fund",
+      "at": 0.08,
+      "hot": true,
+      "col": "#b8392c"
+     },
+     {
+      "x": 1140,
+      "y": 380,
+      "w": 380,
+      "label": "Commercial paper",
+      "sub": "companies' short-term loans",
+      "glyph": "paper",
+      "at": 0.3
+     }
+    ],
+    "arrows": [
+     [
+      1,
+      0,
+      "withdrawals",
+      0.12
+     ],
+     [
+      1,
+      2,
+      "forced sales",
+      0.35
+     ]
+    ],
+    "foot": [
+     "Response: a Treasury guarantee for money market funds,",
+     "and a Fed facility to finance purchases of their commercial paper"
+    ],
+    "footAt": 0.65,
+    "footY": 820
+   },
+   "text": "Investors pulled money out of similar funds, which had to sell commercial paper, the short-term loans that big companies use for everyday cash. The Treasury guaranteed money market funds, and the Fed set up a facility to finance purchases of that paper.",
+   "visual": "investors pull out of funds; funds sell commercial paper"
+  },
+  {
+   "id": "b43",
+   "chapter": "7 · The panic",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "ted",
+      "col": "#b8392c",
+      "w": 3
+     }
+    ],
+    "xr": [
+     2006,
+     2010
+    ],
+    "yr": [
+     0,
+     5
+    ],
+    "yt": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "xt": [
+     2006,
+     2007,
+     2008,
+     2009,
+     2010
+    ],
+    "unit": "TED spread, percentage points (daily)",
+    "draw": [
+     0.02,
+     0.6
+    ],
+    "hl": [
+     {
+      "y": 0.47,
+      "col": "#8d927f",
+      "at": 0.2
+     }
+    ],
+    "vl": [
+     {
+      "x": 2008.706,
+      "label": [
+       "Lehman",
+       "Sep 15"
+      ],
+      "at": 0.3,
+      "align": "right",
+      "ly": 0
+     }
+    ],
+    "dots": [
+     {
+      "x": 2008.775,
+      "y": 4.58,
+      "label": "Oct 10, 2008: 4.58",
+      "at": 0.7,
+      "dx": 18,
+      "dy": -6
+     }
+    ],
+    "tags": [
+     {
+      "text": "Sep 12: 1.36",
+      "ax": 330,
+      "ay": 330,
+      "at": 0.4,
+      "fill": "#8d927f",
+      "px": 34
+     },
+     {
+      "text": "≈10× the 2006 average",
+      "ax": 330,
+      "ay": 430,
+      "at": 0.85,
+      "fill": "#b8392c",
+      "px": 34
+     }
+    ],
+    "head": "Fear, measured · FRED (TEDRATE)"
+   },
+   "text": "The TED spread shows the fear. On Friday, September 12, before Lehman, it was 1.36 points. On October 10, it reached 4.58, nearly ten times its 2006 average.",
+   "visual": "TED spread 2006 to 2009 with Lehman marked",
+   "say": "The Ted spread shows the fear. On Friday, September twelfth, before Leeman, it was one point three six points. On October tenth, it reached four point five eight, nearly ten times its two thousand and six average."
+  },
+  {
+   "id": "b44",
+   "chapter": "7 · The panic",
+   "scene": "counter",
+   "p": {
+    "head": "Washington Mutual, September 25, 2008 · FDIC",
+    "tiles": [
+     {
+      "big": "$307bn",
+      "small": "in assets",
+      "label": "failed"
+     },
+     {
+      "big": "the largest",
+      "small": "US bank failure in FDIC records since 1934",
+      "label": "still",
+      "col": "#b8392c"
+     }
+    ]
+   },
+   "text": "Ordinary banks failed too. On September 25, Washington Mutual failed, with $307 billion in assets. In the FDIC's list of failures back to 1934, it is still the largest bank failure in American history.",
+   "visual": "WaMu",
+   "say": "Ordinary banks failed too. On September twenty-fifth, Washington Mutual failed, with three hundred and seven billion dollars in assets. In the F.D.I.C.'s list of failures back to nineteen thirty-four, it is still the largest bank failure in American history."
+  },
+  {
+   "id": "b45",
+   "chapter": "7 · The panic",
+   "scene": "vbars",
+   "p": {
+    "head": "US bank failures per year · our count of the FDIC failures list",
+    "max": 160,
+    "yt": [
+     0,
+     40,
+     80,
+     120,
+     160
+    ],
+    "lpx": 26,
+    "vpx": 30,
+    "step": 0.04,
+    "bars": [
+     {
+      "label": "2000",
+      "value": 7,
+      "txt": "7",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2001",
+      "value": 4,
+      "txt": "4",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2002",
+      "value": 11,
+      "txt": "11",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2003",
+      "value": 3,
+      "txt": "3",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2004",
+      "value": 4,
+      "txt": "4",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2005",
+      "value": 0,
+      "txt": "0",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2006",
+      "value": 0,
+      "txt": "0",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2007",
+      "value": 3,
+      "txt": "3",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2008",
+      "value": 25,
+      "txt": "25",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2009",
+      "value": 140,
+      "txt": "140",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2010",
+      "value": 157,
+      "txt": "157",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2011",
+      "value": 92,
+      "txt": "92",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2012",
+      "value": 51,
+      "txt": "51",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2013",
+      "value": 24,
+      "txt": "24",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2014",
+      "value": 18,
+      "txt": "18",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2015",
+      "value": 8,
+      "txt": "8",
+      "col": "#1f6a48"
+     }
+    ],
+    "big": "465",
+    "bigSub": "failures, 2008 to 2012",
+    "bigPos": [
+     560,
+     330
+    ],
+    "bigAlign": "center",
+    "bigAt": 0.6,
+    "foot": "2001 to 2007: 25 failures · FDIC BankFind, failures only (not assistance)"
+   },
+   "text": "We counted every failure on that list. From 2001 to 2007, 25 banks failed. From 2008 to 2012, 465 did, with 157 in 2010 alone.",
+   "visual": "failures per year 2000 to 2015",
+   "say": "We counted every failure on that list. From two thousand and one to two thousand and seven, twenty-five banks failed. From two thousand and eight to twenty twelve, four hundred and sixty-five did, with one hundred and fifty-seven in twenty ten alone."
+  },
+  {
+   "id": "b46",
+   "chapter": "8 · TARP and the Fed",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "October 3, 2008:",
+     "TARP, up to $700 billion"
+    ],
+    "accent": [
+     1
+    ],
+    "sub": "the Emergency Economic Stabilization Act becomes law"
+   },
+   "text": "Then the rescue. On October 3, 2008, the Emergency Economic Stabilization Act became law. It created the Troubled Asset Relief Program, TARP, and authorized up to $700 billion.",
+   "visual": "statement",
+   "say": "Then the rescue. On October third, two thousand and eight, the Emergency Economic Stabilization Act became law. It created the Troubled Asset Relief Program, TARP, and authorized up to seven hundred billion dollars."
+  },
+  {
+   "id": "b47",
+   "chapter": "8 · TARP and the Fed",
+   "scene": "hbars",
+   "p": {
+    "head": "TARP, $ billion · US Treasury, all programs closed",
+    "max": 720,
+    "x0": 640,
+    "lh": 120,
+    "rows": [
+     {
+      "label": "Authorized",
+      "value": 700,
+      "txt": "$700bn",
+      "col": "#8d927f"
+     },
+     {
+      "label": "Paid out",
+      "value": 443.5,
+      "txt": "$443.5bn",
+      "col": "#285c8c"
+     },
+     {
+      "label": "Collected",
+      "sub": "incl. extra AIG shares",
+      "value": 443.1,
+      "txt": "$443.1bn",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "Lifetime cost",
+      "sub": "mostly housing programs",
+      "value": 31.1,
+      "txt": "about $31bn",
+      "col": "#b8392c"
+     }
+    ],
+    "foot": "Banks, carmakers, credit markets, AIG and homeowners · collected $425.5bn before the extra AIG shares"
+   },
+   "text": "TARP money went into banks, carmakers, credit markets, AIG and help for homeowners. When every program had closed, Treasury had paid out $443.5 billion and collected $443.1 billion, counting extra AIG shares. Its estimate of the lifetime cost is about $31 billion, mostly from the help for homeowners.",
+   "visual": "TARP authorized, paid, collected, cost",
+   "say": "TARP money went into banks, carmakers, credit markets, A.I.G. And help for homeowners. When every program had closed, Treasury had paid out four hundred and forty-three point five billion dollars and collected four hundred and forty-three point one billion dollars, counting extra A.I.G. Shares. Its estimate of the lifetime cost is about thirty-one billion dollars, mostly from the help for homeowners."
+  },
+  {
+   "id": "b48",
+   "chapter": "8 · TARP and the Fed",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "target",
+      "col": "#b8392c",
+      "w": 5
+     }
+    ],
+    "xr": [
+     2006,
+     2017
+    ],
+    "yr": [
+     0,
+     6
+    ],
+    "yt": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "yf": "pct",
+    "xt": [
+     2006,
+     2008,
+     2010,
+     2012,
+     2014,
+     2016
+    ],
+    "unit": "Fed's target rate (upper limit from Dec 2008)",
+    "draw": [
+     0.02,
+     0.6
+    ],
+    "bands": [
+     {
+      "x0": 2008.96,
+      "x1": 2015.96,
+      "label": "seven years at 0–0.25%",
+      "at": 0.7,
+      "ly": 330
+     }
+    ],
+    "dots": [
+     {
+      "x": 2007.6,
+      "y": 5.25,
+      "label": "Sep 2007: 5.25%",
+      "at": 0.2,
+      "dx": 18,
+      "dy": -14
+     }
+    ],
+    "tags": [
+     {
+      "text": "10 cuts in 15 months",
+      "ax": 1780,
+      "ay": 300,
+      "at": 0.45,
+      "align": "right",
+      "fill": "#b8392c",
+      "px": 36
+     }
+    ],
+    "head": "The Fed cuts to zero · FRED (DFEDTAR, DFEDTARU)"
+   },
+   "text": "The Federal Reserve moved faster. It cut its target rate ten times in fifteen months, from 5.25% in September 2007 to a range of zero to a quarter of a percent in December 2008. It held there for seven years.",
+   "visual": "target rate 2006 to 2016",
+   "say": "The Federal Reserve moved faster. It cut its target rate ten times in fifteen months, from five point two five percent in September two thousand and seven to a range of zero to a quarter of a percent in December two thousand and eight. It held there for seven years."
+  },
+  {
+   "id": "b49",
+   "chapter": "8 · TARP and the Fed",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "November 2008: the Fed buys",
+     "mortgage-backed securities"
+    ],
+    "accent": [
+     1
+    ],
+    "sub": [
+     "up to $500 billion, plus up to $100 billion of debt from Fannie, Freddie and the home loan banks",
+     "it also lent to firms that were not banks"
+    ]
+   },
+   "text": "It lent to firms that were not banks, and in November 2008 it began buying mortgage-backed securities: up to $500 billion, plus up to $100 billion of debt from the government-sponsored mortgage firms.",
+   "visual": "statement",
+   "say": "It lent to firms that were not banks, and in November two thousand and eight it began buying mortgage-backed securities: up to five hundred billion dollars, plus up to one hundred billion dollars of debt from the government-sponsored mortgage firms."
+  },
+  {
+   "id": "b50",
+   "chapter": "8 · TARP and the Fed",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "walcl",
+      "col": "#1f6a48",
+      "w": 5
+     }
+    ],
+    "xr": [
+     2007,
+     2017
+    ],
+    "yr": [
+     0,
+     5
+    ],
+    "yt": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "xt": [
+     2007,
+     2009,
+     2011,
+     2013,
+     2015,
+     2017
+    ],
+    "unit": "Federal Reserve total assets, $ trillion (weekly)",
+    "draw": [
+     0.02,
+     0.7
+    ],
+    "vl": [
+     {
+      "x": 2008.706,
+      "label": "Lehman",
+      "at": 0.1,
+      "align": "right",
+      "ly": 0
+     }
+    ],
+    "dots": [
+     {
+      "x": 2008.692,
+      "y": 0.93,
+      "label": "Sep 10, 2008: $0.93tn",
+      "at": 0.2,
+      "dx": 18,
+      "dy": 44
+     },
+     {
+      "x": 2008.961,
+      "y": 2.25,
+      "label": "Dec 17: $2.25tn",
+      "at": 0.45,
+      "dx": 18,
+      "dy": -44
+     },
+     {
+      "x": 2015.04,
+      "y": 4.52,
+      "label": "Jan 2015: $4.5tn",
+      "at": 0.8,
+      "dx": 0,
+      "dy": 50,
+      "align": "center"
+     }
+    ],
+    "head": "The Fed's balance sheet · FRED (WALCL)"
+   },
+   "text": "The Fed's balance sheet shows the scale. On September 10, 2008, it held $0.93 trillion of assets. By December 17, it held $2.25 trillion: 2.4 times as much in three months. By 2015 it would reach $4.5 trillion.",
+   "visual": "Fed total assets 2007 to 2017",
+   "say": "The Fed's balance sheet shows the scale. On September tenth, two thousand and eight, it held zero point nine three trillion dollars of assets. By December seventeenth, it held two point two five trillion dollars: two point four times as much in three months. By twenty fifteen it would reach four point five trillion dollars."
+  },
+  {
+   "id": "b51",
+   "chapter": "8 · TARP and the Fed",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "May 2009: stress tests",
+     "of the 19 largest",
+     "bank holding companies"
+    ],
+    "accent": [
+     0
+    ],
+    "sub": "how much capital each would need if the downturn got worse"
+   },
+   "text": "In May 2009, regulators published stress tests of the 19 largest bank holding companies, showing how much capital each would need even if the downturn got worse.",
+   "visual": "statement",
+   "say": "In May two thousand and nine, regulators published stress tests of the nineteen largest bank holding companies, showing how much capital each would need even if the downturn got worse."
+  },
+  {
+   "id": "b52",
+   "chapter": "9 · The cost in jobs and homes",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "The recession:",
+     "December 2007 to June 2009"
+    ],
+    "accent": [
+     1
+    ],
+    "sub": "the longest since the Second World War (NBER dates; Federal Reserve History)"
+   },
+   "text": "Now the cost. The recession ran from December 2007 to June 2009, the longest since the Second World War.",
+   "visual": "statement",
+   "say": "Now the cost. The recession ran from December two thousand and seven to June two thousand and nine, the longest since the Second World War."
+  },
+  {
+   "id": "b53",
+   "chapter": "9 · The cost in jobs and homes",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "payems",
+      "col": "#285c8c",
+      "w": 5
+     }
+    ],
+    "xr": [
+     2005,
+     2016
+    ],
+    "yr": [
+     125,
+     145
+    ],
+    "yt": [
+     125,
+     130,
+     135,
+     140,
+     145
+    ],
+    "xt": [
+     2005,
+     2007,
+     2009,
+     2011,
+     2013,
+     2015
+    ],
+    "unit": "payroll jobs, millions",
+    "draw": [
+     0.02,
+     0.75
+    ],
+    "bands": [
+     {
+      "x0": 2007.92,
+      "x1": 2009.5,
+      "label": "recession",
+      "col": "rgba(29,43,36,0.08)",
+      "at": 0.05
+     }
+    ],
+    "hl": [
+     {
+      "y": 138.395,
+      "col": "#8d927f",
+      "at": 0.3
+     }
+    ],
+    "dots": [
+     {
+      "x": 2007.958,
+      "label": "Dec 2007 peak",
+      "at": 0.15,
+      "dx": 0,
+      "dy": -22,
+      "align": "center",
+      "col": "#285c8c"
+     },
+     {
+      "x": 2010.125,
+      "label": [
+       "Feb 2010: −8.7 million",
+       ""
+      ],
+      "at": 0.45,
+      "dx": 18,
+      "dy": 40
+     },
+     {
+      "x": 2014.375,
+      "label": "May 2014: back",
+      "at": 0.8,
+      "dx": -18,
+      "dy": -22,
+      "align": "right",
+      "col": "#1f6a48"
+     }
+    ],
+    "head": "Jobs · BLS via FRED (PAYEMS)"
+   },
+   "text": "In today's data, payroll jobs peaked in December 2007 and fell until February 2010. 8.7 million jobs were lost. It took until May 2014, more than six years after the peak, to get back to the old number.",
+   "visual": "payroll jobs with peak, trough, recovery",
+   "say": "In today's data, payroll jobs peaked in December two thousand and seven and fell until February twenty ten. Eight point seven million jobs were lost. It took until May twenty fourteen, more than six years after the peak, to get back to the old number."
+  },
+  {
+   "id": "b54",
+   "chapter": "9 · The cost in jobs and homes",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "unrate",
+      "col": "#9a6e12",
+      "w": 5
+     }
+    ],
+    "xr": [
+     2005,
+     2017
+    ],
+    "yr": [
+     0,
+     11
+    ],
+    "yt": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "yf": "pct",
+    "xt": [
+     2005,
+     2007,
+     2009,
+     2011,
+     2013,
+     2015,
+     2017
+    ],
+    "unit": "unemployment rate",
+    "draw": [
+     0.02,
+     0.75
+    ],
+    "bands": [
+     {
+      "x0": 2007.92,
+      "x1": 2009.5,
+      "label": "recession",
+      "col": "rgba(29,43,36,0.08)",
+      "at": 0.05
+     }
+    ],
+    "hl": [
+     {
+      "y": 5.0,
+      "col": "#8d927f",
+      "at": 0.2
+     }
+    ],
+    "dots": [
+     {
+      "x": 2007.958,
+      "y": 5.0,
+      "label": "Dec 2007: 5%",
+      "at": 0.15,
+      "dx": 0,
+      "dy": 50,
+      "align": "center",
+      "col": "#9a6e12"
+     },
+     {
+      "x": 2009.792,
+      "label": "Oct 2009: 10%",
+      "at": 0.4,
+      "dx": 18,
+      "dy": -14
+     },
+     {
+      "x": 2015.708,
+      "y": 5.0,
+      "label": "Sep 2015: 5%",
+      "at": 0.75,
+      "dx": 0,
+      "dy": 50,
+      "align": "center",
+      "col": "#9a6e12"
+     }
+    ],
+    "head": "Unemployment · BLS via FRED (UNRATE)"
+   },
+   "text": "Unemployment doubled, from 5% in December 2007 to 10% in October 2009. It did not get back to 5% until September 2015.",
+   "visual": "unemployment 2005 to 2017",
+   "say": "Unemployment doubled, from five percent in December two thousand and seven to ten percent in October two thousand and nine. It did not get back to five percent until September twenty fifteen."
+  },
+  {
+   "id": "b55",
+   "chapter": "9 · The cost in jobs and homes",
+   "scene": "vbars",
+   "p": {
+    "head": "Americans with a new foreclosure on their credit record, millions a year · our sums of NY Fed data",
+    "max": 2.2,
+    "yt": [
+     0,
+     0.5,
+     1,
+     1.5,
+     2
+    ],
+    "lpx": 26,
+    "vpx": 30,
+    "step": 0.04,
+    "bars": [
+     {
+      "label": "2003",
+      "value": 0.745,
+      "txt": "0.7",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2004",
+      "value": 0.71,
+      "txt": "0.7",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2005",
+      "value": 0.645,
+      "txt": "0.6",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2006",
+      "value": 0.762,
+      "txt": "0.8",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2007",
+      "value": 1.186,
+      "txt": "1.2",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2008",
+      "value": 1.756,
+      "txt": "1.8",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2009",
+      "value": 2.038,
+      "txt": "2.0",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2010",
+      "value": 1.845,
+      "txt": "1.8",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2011",
+      "value": 1.206,
+      "txt": "1.2",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2012",
+      "value": 0.998,
+      "txt": "1.0",
+      "col": "#b8392c"
+     },
+     {
+      "label": "2013",
+      "value": 0.708,
+      "txt": "0.7",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2014",
+      "value": 0.496,
+      "txt": "0.5",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "2015",
+      "value": 0.404,
+      "txt": "0.4",
+      "col": "#1f6a48"
+     }
+    ],
+    "big": "9 million",
+    "bigSub": "2007 to 2012",
+    "bigPos": [
+     1700,
+     300
+    ],
+    "bigAt": 0.5,
+    "foot": "NY Fed Consumer Credit Panel/Equifax · people, not homes: a joint mortgage can count more than once"
+   },
+   "text": "Homes. We added up the New York Fed's count of people with a new foreclosure on their credit record. From 2007 to 2012 it was 9 million, about 4.7 million more than the pace of 2003 to 2006. A joint mortgage can count more than once, so these are people, not houses.",
+   "visual": "foreclosure notations by year",
+   "say": "Homes. We added up the New York Fed's count of people with a new foreclosure on their credit record. From two thousand and seven to twenty twelve it was nine million, about four point seven million more than the pace of two thousand and three to two thousand and six. A joint mortgage can count more than once, so these are people, not houses."
+  },
+  {
+   "id": "b56",
+   "chapter": "9 · The cost in jobs and homes",
+   "scene": "counter",
+   "p": {
+    "head": "By early 2011 · FCIC Report",
+    "tiles": [
+     {
+      "big": "≈4 million",
+      "small": "families",
+      "label": "lost homes to foreclosure",
+      "col": "#b8392c"
+     },
+     {
+      "big": "4.5 million",
+      "small": "in the process, or seriously behind",
+      "label": "and another"
+     }
+    ]
+   },
+   "text": "The official inquiry counted families: by early 2011, about four million had lost their homes to foreclosure, and another four and a half million were in the process or seriously behind.",
+   "visual": "FCIC families",
+   "say": "The official inquiry counted families: by early twenty eleven, about four million had lost their homes to foreclosure, and another four and a half million were in the process or seriously behind."
+  },
+  {
+   "id": "b57",
+   "chapter": "9 · The cost in jobs and homes",
+   "scene": "lines",
+   "p": {
+    "charts": [
+     {
+      "series": [
+       {
+        "k": "networth",
+        "col": "#1f6a48",
+        "w": 5
+       }
+      ],
+      "xr": [
+       2003,
+       2015
+      ],
+      "yr": [
+       40,
+       90
+      ],
+      "yt": [
+       40,
+       60,
+       80
+      ],
+      "xt": [
+       2003,
+       2006,
+       2009,
+       2012,
+       2015
+      ],
+      "unit": "household net worth, $ trillion",
+      "draw": [
+       0.02,
+       0.35
+      ],
+      "box": [
+       110,
+       115,
+       1700,
+       440
+      ],
+      "tags": [
+       {
+        "text": "−$11.4 trillion (−16%)",
+        "ax": 1780,
+        "ay": 280,
+        "at": 0.3,
+        "align": "right",
+        "fill": "#b8392c",
+        "px": 36
+       }
+      ],
+      "dots": [
+       {
+        "x": 2007.625,
+        "label": "2007",
+        "at": 0.2,
+        "dx": 0,
+        "dy": -20,
+        "align": "center"
+       },
+       {
+        "x": 2009.125,
+        "label": "early 2009",
+        "at": 0.3,
+        "dx": 0,
+        "dy": 48,
+        "align": "center"
+       }
+      ],
+      "head": "Wealth · Federal Reserve Z.1 via FRED (TNWBSHNO)"
+     },
+     {
+      "series": [
+       {
+        "k": "homeown",
+        "col": "#285c8c",
+        "w": 5
+       }
+      ],
+      "xr": [
+       1965,
+       2026.5
+      ],
+      "yr": [
+       60,
+       70
+      ],
+      "yt": [
+       60,
+       62,
+       64,
+       66,
+       68,
+       70
+      ],
+      "yf": "pct",
+      "xt": [
+       1965,
+       1975,
+       1985,
+       1995,
+       2005,
+       2015,
+       2025
+      ],
+      "unit": "homeownership rate",
+      "draw": [
+       0.45,
+       0.85
+      ],
+      "box": [
+       110,
+       610,
+       1700,
+       440
+      ],
+      "dots": [
+       {
+        "x": 2004.375,
+        "label": "2004: 69.2%",
+        "at": 0.7,
+        "dx": -18,
+        "dy": -10,
+        "align": "right",
+        "col": "#285c8c"
+       },
+       {
+        "x": 2016.375,
+        "label": "2016: 62.9%",
+        "at": 0.85,
+        "dx": 0,
+        "dy": 48,
+        "align": "center"
+       }
+      ],
+      "head": "Homeownership · Census via FRED (RHORUSQ156N)"
+     }
+    ]
+   },
+   "text": "By our calculation from the Fed's accounts, US household net worth fell $11.4 trillion, or 16%, from its peak in 2007 to early 2009. Homeownership fell from 69.2% in 2004 to 62.9% in 2016, back to where the series began in 1965.",
+   "visual": "net worth fall; homeownership back to its 1965 level",
+   "say": "By our calculation from the Fed's accounts, U.S. Household net worth fell eleven point four trillion dollars, or sixteen percent, from its peak in two thousand and seven to early two thousand and nine. Homeownership fell from sixty-nine point two percent in two thousand and four to sixty-two point nine percent in twenty sixteen, back to where the series began in nineteen sixty-five."
+  },
+  {
+   "id": "b58",
+   "chapter": "9 · The cost in jobs and homes",
+   "scene": "line",
+   "p": {
+    "series": [
+     {
+      "k": "hp",
+      "col": "#1f6a48",
+      "w": 5
+     },
+     {
+      "k": "hp_real",
+      "col": "#b8392c",
+      "w": 5
+     }
+    ],
+    "legend": [
+     {
+      "col": "#1f6a48",
+      "txt": "house prices"
+     },
+     {
+      "col": "#b8392c",
+      "txt": "after inflation (CPI-U)"
+     }
+    ],
+    "legendX": 330,
+    "legendY": 250,
+    "xr": [
+     2000,
+     2026.7
+    ],
+    "yr": [
+     80,
+     350
+    ],
+    "yt": [
+     100,
+     150,
+     200,
+     250,
+     300,
+     350
+    ],
+    "xt": [
+     2000,
+     2005,
+     2010,
+     2015,
+     2020,
+     2025
+    ],
+    "unit": "January 2000 = 100",
+    "draw": [
+     0.02,
+     0.8
+    ],
+    "dots": [
+     {
+      "x": 2017.042,
+      "label": [
+       "Jan 2017: back, 10.5 years on"
+      ],
+      "at": 0.45,
+      "dx": -18,
+      "dy": -30,
+      "align": "right",
+      "col": "#1f6a48"
+     },
+     {
+      "x": 2021.208,
+      "k": "hp_real",
+      "label": [
+       "2021: back after inflation,",
+       "almost 15 years on"
+      ],
+      "at": 0.85,
+      "dx": 18,
+      "dy": 40
+     }
+    ],
+    "head": "How long to come back · Case-Shiller and CPI-U via FRED"
+   },
+   "text": "House prices took longest. From the July 2006 peak, it was ten and a half years, until January 2017, before the national index was back. Measured after inflation, it took almost fifteen years, until 2021.",
+   "visual": "house prices nominal and real; recovery dates",
+   "say": "House prices took longest. From the July two thousand and six peak, it was ten and a half years, until January twenty seventeen, before the national index was back. Measured after inflation, it took almost fifteen years, until twenty twenty-one."
+  },
+  {
+   "id": "b59",
+   "chapter": "10 · What changed",
+   "scene": "bullets",
+   "p": {
+    "head": "Dodd-Frank Act, July 21, 2010",
+    "items": [
+     "Tougher capital and leverage rules for big firms",
+     "Regular stress tests",
+     "Lenders must check a borrower can repay",
+     "Securitizers keep part of the risk",
+     "A Consumer Financial Protection Bureau",
+     "The Volcker Rule: limits on banks' own trading",
+     "Fed emergency loans: broad programs only",
+     "Living wills: plans to fail without a rescue"
+    ],
+    "reveal": [
+     0.45,
+     0.7,
+     9,
+     9,
+     9,
+     9,
+     9,
+     9
+    ],
+    "px": 40
+   },
+   "text": "What changed? In July 2010, the Dodd-Frank Act became law. Firms whose failure could threaten the system face tougher capital and leverage requirements, and regular stress tests.",
+   "visual": "Dodd-Frank, items 1-2",
+   "say": "What changed? In July twenty ten, the Dodd Frank Act became law. Firms whose failure could threaten the system face tougher capital and leverage requirements, and regular stress tests."
+  },
+  {
+   "id": "b60",
+   "chapter": "10 · What changed",
+   "scene": "bullets",
+   "p": {
+    "head": "Dodd-Frank Act, July 21, 2010",
+    "items": [
+     "Tougher capital and leverage rules for big firms",
+     "Regular stress tests",
+     "Lenders must check a borrower can repay",
+     "Securitizers keep part of the risk",
+     "A Consumer Financial Protection Bureau",
+     "The Volcker Rule: limits on banks' own trading",
+     "Fed emergency loans: broad programs only",
+     "Living wills: plans to fail without a rescue"
+    ],
+    "reveal": [
+     0,
+     0,
+     0.05,
+     0.3,
+     0.55,
+     0.75,
+     9,
+     9
+    ],
+    "px": 40
+   },
+   "text": "Lenders must check that a borrower can repay a mortgage. Anyone who securitizes loans has to keep part of the risk. A new Consumer Financial Protection Bureau was created. The Volcker Rule limits banks trading for their own account.",
+   "visual": "Dodd-Frank, items 3-6",
+   "say": "Lenders must check that a borrower can repay a mortgage. Anyone who securitizes loans has to keep part of the risk. A new Consumer Financial Protection Bureau was created. The Volker Rule limits banks trading for their own account."
+  },
+  {
+   "id": "b61",
+   "chapter": "10 · What changed",
+   "scene": "bullets",
+   "p": {
+    "head": "Dodd-Frank Act, July 21, 2010",
+    "items": [
+     "Tougher capital and leverage rules for big firms",
+     "Regular stress tests",
+     "Lenders must check a borrower can repay",
+     "Securitizers keep part of the risk",
+     "A Consumer Financial Protection Bureau",
+     "The Volcker Rule: limits on banks' own trading",
+     "Fed emergency loans: broad programs only",
+     "Living wills: plans to fail without a rescue"
+    ],
+    "reveal": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.1,
+     0.6
+    ],
+    "px": 40
+   },
+   "text": "The Fed can no longer lend to a single failing firm the way it did for Bear and AIG; emergency lending must be open to many firms. And big firms must write living wills: plans for failing without a rescue.",
+   "visual": "Dodd-Frank, items 7-8",
+   "say": "The Fed can no longer lend to a single failing firm the way it did for Bear and A.I.G.; emergency lending must be open to many firms. And big firms must write living wills: plans for failing without a rescue."
+  },
+  {
+   "id": "b62",
+   "chapter": "10 · What changed",
+   "scene": "vbars",
+   "p": {
+    "head": "Mortgages to borrowers with credit scores under 620, share of mortgage dollars · our sums of NY Fed data",
+    "max": 16,
+    "yt": [
+     0,
+     4,
+     8,
+     12,
+     16
+    ],
+    "yf": "pct",
+    "lpx": 24,
+    "vpx": 28,
+    "step": 0.03,
+    "bars": [
+     {
+      "label": "’03",
+      "value": 7.7,
+      "txt": "7.7%",
+      "col": "#b8392c"
+     },
+     {
+      "label": "’04",
+      "value": 12.5,
+      "txt": "",
+      "col": "#b8392c"
+     },
+     {
+      "label": "’05",
+      "value": 12.0,
+      "txt": "",
+      "col": "#b8392c"
+     },
+     {
+      "label": "’06",
+      "value": 13.6,
+      "txt": "13.6%",
+      "col": "#b8392c"
+     },
+     {
+      "label": "’07",
+      "value": 12.7,
+      "txt": "",
+      "col": "#b8392c"
+     },
+     {
+      "label": "’08",
+      "value": 9.1,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’09",
+      "value": 5.7,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’10",
+      "value": 4.8,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’11",
+      "value": 3.4,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’12",
+      "value": 2.9,
+      "txt": "2.9%",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’13",
+      "value": 3.1,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’14",
+      "value": 4.5,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’15",
+      "value": 3.9,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’16",
+      "value": 3.6,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’17",
+      "value": 3.9,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’18",
+      "value": 3.5,
+      "txt": "",
+      "col": "#1f6a48"
+     },
+     {
+      "label": "’19",
+      "value": 3.7,
+      "txt": "3.7%",
+      "col": "#1f6a48"
+     }
+    ],
+    "big": "3.7%",
+    "bigSub": "average, 2010 to 2019",
+    "bigPos": [
+     1700,
+     300
+    ],
+    "bigAt": 0.7
+   },
+   "text": "Lending changed too. Mortgages to borrowers with scores under 620 were 13.6% of mortgage dollars in 2006. By 2012 they were 2.9%, and from 2010 to 2019 they averaged 3.7%.",
+   "visual": "under-620 share 2003 to 2019",
+   "say": "Lending changed too. Mortgages to borrowers with scores under six hundred and twenty were thirteen point six percent of mortgage dollars in two thousand and six. By twenty twelve they were two point nine percent, and from twenty ten to twenty nineteen they averaged three point seven percent."
+  },
+  {
+   "id": "b63",
+   "chapter": "10 · What changed",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Too far, or not far enough?",
+     "Still argued."
+    ],
+    "accent": [
+     1
+    ],
+    "sub": "Four members of the inquiry wrote dissents with different accounts of the causes"
+   },
+   "text": "Whether the new rules went too far, or not far enough, is still argued. Even the official inquiry split: four of its members wrote dissents giving different accounts of the causes.",
+   "visual": "statement"
+  },
+  {
+   "id": "b64",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "px": 40,
+    "items": [
+     "Case-Shiller is a national average, not any one city",
+     "Prices are not inflation-adjusted unless we say so",
+     "Credit score under 620: our stand-in for subprime"
+    ]
+   },
+   "text": "Limits. The Case-Shiller index is a national average, not any one city, and our house prices are not adjusted for inflation unless we say so. A credit score under 620 is our stand-in for subprime, not an official definition.",
+   "visual": "limits",
+   "say": "Limits. The Case Shiller index is a national average, not any one city, and our house prices are not adjusted for inflation unless we say so. A credit score under six hundred and twenty is our stand-in for subprime, not an official definition."
+  },
+  {
+   "id": "b65",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "px": 40,
+    "items": [
+     "Data get revised: real GDP fall 4.3% (2013 data), 4.0% today",
+     "The New York Fed counts people, not homes",
+     "The causes are still debated"
+    ]
+   },
+   "text": "Data get revised. In 2013, the Fed counted a 4.3% fall in real GDP; in today's data it is 4.0%. The New York Fed counts people, not homes. And the causes of the crisis are still debated.",
+   "visual": "limits continued",
+   "say": "Data get revised. In twenty thirteen, the Fed counted a four point three percent fall in real G.D.P.; in today's data it is four point zero percent. The New York Fed counts people, not homes. And the causes of the crisis are still debated."
+  },
+  {
+   "id": "b66",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "px": 42,
+    "items": [
+     "Cheap money and rising prices made risky loans look safe",
+     "Ratings spread them; leverage let small losses break big firms",
+     "When trust went, it went all at once"
+    ]
+   },
+   "text": "Three things to remember. Cheap money and rising prices made risky loans look safe. Securitization and ratings spread them, and leverage let small losses break big firms. And when trust went, it went all at once.",
+   "visual": "three things"
+  },
+  {
+   "id": "b67",
+   "chapter": "",
+   "scene": "endcard",
+   "p": {
+    "lines": [
+     "8.7 million jobs. About 4 million family homes.",
+     "10.5 years for house prices to come back."
+    ]
+   },
+   "text": "8.7 million jobs, about four million family homes, and ten and a half years for house prices to come back. Every source is listed in the description. If you want the next one in this series, subscribe.",
+   "visual": "end card",
+   "say": "Eight point seven million jobs, about four million family homes, and ten and a half years for house prices to come back. Every source is listed in the description. If you want the next one in this series, subscribe."
+  }
+ ]
+}

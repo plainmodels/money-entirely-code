@@ -1,0 +1,77 @@
+[
+ {
+  "id": "short1_triple_a",
+  "title": "30 triple-A ratings every working day: Moody's, 2006",
+  "head": [
+   "Triple-A, 30 times",
+   "every working day"
+  ],
+  "beats": [
+   "b22",
+   "b23"
+  ],
+  "sx": 110,
+  "sw": 1700,
+  "tag": "Full video: the entire 2008 financial crisis",
+  "thumb": {
+   "big": [
+    "30 TRIPLE-As",
+    "A DAY"
+   ],
+   "small": "Moody's, 2006: 83% of that year's triple-A mortgage securities were later downgraded",
+   "beat": "b23",
+   "at": 0.95
+  },
+  "description": "From 2000 to 2007, Moody's rated nearly 45,000 mortgage-related securities triple-A; in early 2010 only six US companies had that rating. In 2006 alone it gave its triple-A to 30 mortgage-related securities every working day, and 83% of the mortgage securities it rated triple-A that year were later downgraded (Financial Crisis Inquiry Commission, Final Report, p. xxv). From the full video on Money, Entirely. #2008financialcrisis #economics #history\n\nSubscribe: https://www.youtube.com/@MoneyEntirely?sub_confirmation=1"
+ },
+ {
+  "id": "short2_leverage",
+  "title": "$33 for every $1: why a 3% fall could wipe out Bear Stearns",
+  "head": [
+   "$33 of assets",
+   "for every $1 of its own"
+  ],
+  "beats": [
+   "b25",
+   "b26"
+  ],
+  "sx": 110,
+  "sw": 1700,
+  "tag": "Full video: the entire 2008 financial crisis",
+  "thumb": {
+   "big": [
+    "A 3% FALL",
+    "WIPES IT OUT"
+   ],
+   "small": "Bear Stearns, end of 2007: $11.8bn of its own, $383.6bn of debts",
+   "beat": "b26",
+   "at": 0.9
+  },
+  "description": "At the end of 2007, Bear Stearns had $11.8 billion of equity and $383.6 billion of liabilities (Financial Crisis Inquiry Commission, Final Report, p. xix-xx). Our arithmetic: about $33 of assets for every $1 of its own, so a 3% fall in the value of what it owned would erase its equity. The inquiry found the five big investment banks ran leverage as high as 40 to 1. From the full video on Money, Entirely. #2008financialcrisis #economics #history\n\nSubscribe: https://www.youtube.com/@MoneyEntirely?sub_confirmation=1"
+ },
+ {
+  "id": "short3_cdo",
+  "title": "How a triple-A slice could lose 56% (a worked example)",
+  "head": [
+   "Triple-A on top",
+   "of risky slices"
+  ],
+  "beats": [
+   "b19",
+   "b20"
+  ],
+  "sx": 110,
+  "sw": 1700,
+  "tag": "Full video: the entire 2008 financial crisis",
+  "thumb": {
+   "big": [
+    "TRIPLE-A",
+    "LOSES 56%"
+   ],
+   "small": "A CDO built from middle slices: a worked example, round numbers",
+   "beat": "b20",
+   "at": 0.95
+  },
+  "description": "A collateralized debt obligation (CDO) gathered the middle slices of many mortgage pools and sliced them again, and its top slice was rated triple-A too. In our worked example with round numbers (not data), if every pool loses 15%, each pool's own triple-A slice is untouched, but the CDO's triple-A slice loses 56%, because all its middle slices fall together. From the full video on Money, Entirely. #2008financialcrisis #economics #history\n\nSubscribe: https://www.youtube.com/@MoneyEntirely?sub_confirmation=1"
+ }
+]
